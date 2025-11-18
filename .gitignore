@@ -1,0 +1,49 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Build directories
+build/
+Build/
+Debug/
+Release/
+x64/
+x86/
+.vs/
+.vscode/
+
+# IDE files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+*.vcxproj.filters
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Python virtual environment (if any)
+venv/
+env/
+*.pyc
+__pycache__/
+
